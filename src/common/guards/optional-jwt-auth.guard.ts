@@ -4,8 +4,8 @@ import { AuthGuard } from "@nestjs/passport";
 /** Attaches `request.user` when a valid bearer token is present, but never blocks the request — used for guest-checkout endpoints. */
 @Injectable()
 export class OptionalJwtAuthGuard extends AuthGuard("jwt") {
-  handleRequest(_err: unknown, user: unknown) {
-    return user ?? null;
+  handleRequest<TUser = unknown>(_err: unknown, user: unknown): TUser {
+    return (user ?? null) as TUser;
   }
 
   canActivate(context: ExecutionContext) {
