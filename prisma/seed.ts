@@ -74,7 +74,7 @@ const PREBUILT_SETS = [
     name: "Flagship 4K Set",
     tagline: "แรงสุดทุกการใช้งาน เล่นเกม 4K เฟรมเรตสูงสุด",
     image: "/components/pc-flagship.svg",
-    badge: "เรือธง",
+    badge: "เต็มบบ",
     build: { cpu: "cpu-r7-7800x3d", mainboard: "mb-b650", gpu: "gpu-rtx4080", ram: "ram-32-ddr5", storage: "ssd-2tb", psu: "psu-850", case: "case-airflow", cooler: "cooler-aio360" },
   },
 ];
